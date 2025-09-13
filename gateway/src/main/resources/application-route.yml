@@ -1,0 +1,40 @@
+spring:
+  cloud:
+    gateway:
+      globalcors:
+        cors-configurations:
+          '[/**]':
+            allowed-origin-patterns: "*"
+            allowed-headers: "*"
+            allowed-methods: "*"
+      default-filters:
+        - AddResponseHeader=X-Response-Abc, 123
+      routes:
+        - id: test-route
+          uri: https://cn.bing.com/
+          predicates:
+            - name: Path
+              args:
+                pattern: /search
+            - name: Query
+              args:
+                param: q
+                regex: haha
+            - Vip=user,fengxiaoliang
+          order: 10
+        - id: order
+          uri: lb://service-order
+          predicates:
+            - Path=/api/order/**
+          filters:
+            - RewritePath=/api/order/?(?<segment>.*), /$\{segment}
+            - OnceToken=X-Resonse-Token, jwt
+        - id: product
+          uri: lb://service-product
+          predicates:
+            - name:  Path
+              args:
+                pattern: /api/product/**
+                matchTrailingSlash: true
+          filters:
+            - RewritePath=/api/product/?(?<segment>.*), /$\{segment}

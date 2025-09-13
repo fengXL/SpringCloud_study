@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CoolRequestEnvironmentPersistentComponent">
+    <option name="environments" value="[{&quot;environmentName&quot;:&quot;order&quot;,&quot;hostAddress&quot;:&quot;http://localhost:80/api/order/**&quot;,&quot;id&quot;:&quot;70a17ffa722a3985b86d30b034ad06d7&quot;,&quot;header&quot;:[],&quot;urlParam&quot;:[],&quot;formData&quot;:[],&quot;formUrlencoded&quot;:[]},{&quot;environmentName&quot;:&quot;product&quot;,&quot;hostAddress&quot;:&quot;http://localhost:80/api/product/**&quot;,&quot;id&quot;:&quot;f5bf48aa40cad7891eb709fcf1fde128&quot;,&quot;header&quot;:[],&quot;urlParam&quot;:[],&quot;formData&quot;:[],&quot;formUrlencoded&quot;:[]}]" />
+  </component>
+</project>
