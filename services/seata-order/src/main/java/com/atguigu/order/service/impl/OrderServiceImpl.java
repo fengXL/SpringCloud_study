@@ -33,7 +33,7 @@ public class OrderServiceImpl implements OrderService {
 
         orderTblMapper.insert(orderTbl);
 
-        // 模拟异常，此时报错哈哈
+        // 模拟异常，此时报错哈哈嘻嘻
         int i = 10/0;
 
         return orderTbl;
